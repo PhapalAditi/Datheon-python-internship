@@ -35,3 +35,38 @@ python hangman.py
 Author
 
 Aditi Phapal
+
+
+---
+
+# 🤖 Task 4: Rule-Based Interactive Chatbot 
+
+About the Project
+
+This project is a simple interactive chatbot developed using Python.
+
+Features
+
+- Greeting messages
+- Basic conversation
+- Current date and time
+- Python, AI and DSA information
+- Programming jokes
+- Exit option
+
+Technologies Used
+
+- Python
+- Random Module
+- Datetime Module
+
+How to Run
+
+1. Download chatbot.py.
+2. Open it in Python or Pydroid 3.
+3. Run the program.
+4. Enter your name and start chatting.
+
+Author
+
+Aditi Phapal
